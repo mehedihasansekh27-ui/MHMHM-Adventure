@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MHMHM Adventure | বিজ্ঞানের রোমাঞ্চকর জগৎ</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4f7fb;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    /* ওপরের মেনুবার */
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: #ffffff;
+      padding: 20px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* প্রধান ব্যানার অংশ */
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a, #0284c7);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 650px;
+      margin: 0 auto 22px auto;
+      color: #e0f2fe;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #38bdf8;
+      color: #0f172a;
+      padding: 10px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* মূল কনটেন্ট সেকশন */
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.6rem;
+      margin-bottom: 25px;
+      color: #0f172a;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      border-top: 4px solid #0284c7;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #1e3a8a;
+    }
+
+    /* নিচের অংশ (Footer) */
+    footer {
+      background-color: #0f172a;
+      color: #94a3b8;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- হেডার -->
+  <header>
+    <div class="logo">🔬 MHMHM Adventure</div>
+    <nav>
+      <a href="#home">হোম</a>
+      <a href="#topics">বিষয়সমূহ</a>
+      <a href="#about">আমাদের সম্পর্কে</a>
+    </nav>
+  </header>
+
+  <!-- হিরো সেকশন -->
+  <section class="hero" id="home">
+    <h1>বিজ্ঞানের অজানা রহস্যের অভিযাত্রা</h1>
+    <p>MHMHM Adventure-এ স্বাগতম! এখানে পদার্থবিজ্ঞান, রসায়ন, জীববিজ্ঞান এবং মহাকাশের জটিল বিষয়গুলো সহজ ও মজার ভাষায় তুলে ধরা হয়।</p>
+    <a href="#topics" class="btn">বিজ্ঞান探索 শুরু করুন</a>
+  </section>
+
+  <!-- বিষয়সমূহ -->
+  <section class="container" id="topics">
+    <h2 class="section-title">বিজ্ঞানের প্রধান শাখাসমূহ</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>⚛️ পদার্থবিজ্ঞান (Physics)</h3>
+        <p>আলো, গতি, মহাকর্ষ এবং কোয়ান্টাম জগতের বিস্ময়কর নিয়মগুলো সহজ উদাহরণের মাধ্যমে জানুন।</p>
+      </div>
+      <div class="card">
+        <h3>🧪 রসায়ন (Chemistry)</h3>
+        <p>পরমাণু, অণু এবং আমাদের দৈনন্দিন জীবনের পেছনে লুকিয়ে থাকা রাসায়নিক বিক্রিয়াগুলো বুঝুন।</p>
+      </div>
+      <div class="card">
+        <h3>🧬 জীববিজ্ঞান (Biology)</h3>
+        <p>মানবদেহ, কোষের গঠন, জেনেটিক্স এবং প্রকৃতির জীববৈচিত্র্যের অজানা তথ্য আবিষ্কার করুন।</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- আমাদের সম্পর্কে -->
+  <section class="container" id="about">
+    <h2 class="section-title">MHMHM Adventure সম্পর্কে</h2>
+    <div class="card">
+      <p>এই ওয়েবসাইটটির মূল লক্ষ্য হলো বিজ্ঞানকে কঠিন সূত্রের গণ্ডি থেকে বের করে কৌতূহল ও আনন্দের সাথে সবার সামনে উপস্থাপন করা। সম্পূর্ণ বিজ্ঞাপনমুক্ত ও পাঠকবান্ধব পরিবেশে বিজ্ঞান শেখার একটি ছোট উদ্যোগ।</p>
+    </div>
+  </section>
+
+  <!-- ফুটার -->
+  <footer>
+    <p>&copy; ২০২৬ MHMHM Adventure | সর্বস্বত্ব সংরক্ষিত</p>
+  </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MHMHM Adventure | বিজ্ঞানের রোমাঞ্চকর জগৎ</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4f7fb;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    /* ওপরের মেনুবার */
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: #ffffff;
+      padding: 20px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* প্রধান ব্যানার অংশ */
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a, #0284c7);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 650px;
+      margin: 0 auto 22px auto;
+      color: #e0f2fe;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #38bdf8;
+      color: #0f172a;
+      padding: 10px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* মূল কনটেন্ট সেকশন */
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.6rem;
+      margin-bottom: 25px;
+      color: #0f172a;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      border-top: 4px solid #0284c7;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #1e3a8a;
+    }
+
+    /* নিচের অংশ (Footer) */
+    footer {
+      background-color: #0f172a;
+      color: #94a3b8;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- হেডার -->
+  <header>
+    <div class="logo">🔬 MHMHM Adventure</div>
+    <nav>
+      <a href="#home">হোম</a>
+      <a href="#topics">বিষয়সমূহ</a>
+      <a href="#about">আমাদের সম্পর্কে</a>
+    </nav>
+  </header>
+
+  <!-- হিরো সেকশন -->
+  <section class="hero" id="home">
+    <h1>বিজ্ঞানের অজানা রহস্যের অভিযাত্রা</h1>
+    <p>MHMHM Adventure-এ স্বাগতম! এখানে পদার্থবিজ্ঞান, রসায়ন, জীববিজ্ঞান এবং মহাকাশের জটিল বিষয়গুলো সহজ ও মজার ভাষায় তুলে ধরা হয়।</p>
+    <a href="#topics" class="btn">বিজ্ঞান探索 শুরু করুন</a>
+  </section>
+
+  <!-- বিষয়সমূহ -->
+  <section class="container" id="topics">
+    <h2 class="section-title">বিজ্ঞানের প্রধান শাখাসমূহ</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>⚛️ পদার্থবিজ্ঞান (Physics)</h3>
+        <p>আলো, গতি, মহাকর্ষ এবং কোয়ান্টাম জগতের বিস্ময়কর নিয়মগুলো সহজ উদাহরণের মাধ্যমে জানুন।</p>
+      </div>
+      <div class="card">
+        <h3>🧪 রসায়ন (Chemistry)</h3>
+        <p>পরমাণু, অণু এবং আমাদের দৈনন্দিন জীবনের পেছনে লুকিয়ে থাকা রাসায়নিক বিক্রিয়াগুলো বুঝুন।</p>
+      </div>
+      <div class="card">
+        <h3>🧬 জীববিজ্ঞান (Biology)</h3>
+        <p>মানবদেহ, কোষের গঠন, জেনেটিক্স এবং প্রকৃতির জীববৈচিত্র্যের অজানা তথ্য আবিষ্কার করুন।</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- আমাদের সম্পর্কে -->
+  <section class="container" id="about">
+    <h2 class="section-title">MHMHM Adventure সম্পর্কে</h2>
+    <div class="card">
+      <p>এই ওয়েবসাইটটির মূল লক্ষ্য হলো বিজ্ঞানকে কঠিন সূত্রের গণ্ডি থেকে বের করে কৌতূহল ও আনন্দের সাথে সবার সামনে উপস্থাপন করা। সম্পূর্ণ বিজ্ঞাপনমুক্ত ও পাঠকবান্ধব পরিবেশে বিজ্ঞান শেখার একটি ছোট উদ্যোগ।</p>
+    </div>
+  </section>
+
+  <!-- ফুটার -->
+  <footer>
+    <p>&copy; ২০২৬ MHMHM Adventure | সর্বস্বত্ব সংরক্ষিত</p>
+  </footer>
+
+</body>
+</html>
